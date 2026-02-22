@@ -66,10 +66,6 @@ bin/Matriz-Esparsa.exe
 
 Desenvolvedores responsáveis pela arquitetura e implementação matemática deste repositório:
 
-## 🤝 Colaboradores
-
-Desenvolvedores responsáveis pela arquitetura e implementação matemática deste repositório:
-
 | [<img src="https://github.com/Iagoolo.png" width="110px;" alt="Iago de O. Lô"/><br><sub><b>Iago de O. Lô</b></sub>](https://github.com/Iagoolo) | [<img src="https://github.com/WillianSilva51.png" width="110px;" alt="Willian Silva"/><br><sub><b>Willian Silva</b></sub>](https://github.com/WillianSilva51) |
 | :---: | :---: |
 
