@@ -1,0 +1,148 @@
+\doxysection{Referência do Arquivo include/utils/utils.hpp}
+\hypertarget{utils_8hpp}{}\label{utils_8hpp}\index{include/utils/utils.hpp@{include/utils/utils.hpp}}
+{\ttfamily \#include "{}matriz/\+Matriz.\+hpp"{}}\newline
+Gráfico de dependência de inclusões para utils.\+hpp\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{utils_8hpp__incl}
+\end{center}
+\end{figure}
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=320pt]{utils_8hpp__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMatriz}{Matriz}} \mbox{\hyperlink{utils_8hpp_a3cbccd713cd5551833ad82c9bcfc1df6}{sum}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}})
+\begin{DoxyCompactList}\small\item\em Soma duas matrizes de mesmo tamanho. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz}{Matriz}} \mbox{\hyperlink{utils_8hpp_a2d6ea721bca7e924fd81570dd9dc6266}{multiply}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}})
+\begin{DoxyCompactList}\small\item\em Multiplica duas matrizes e retorna a matriz resultante. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Funções}
+\Hypertarget{utils_8hpp_a2d6ea721bca7e924fd81570dd9dc6266}\label{utils_8hpp_a2d6ea721bca7e924fd81570dd9dc6266} 
+\index{utils.hpp@{utils.hpp}!multiply@{multiply}}
+\index{multiply@{multiply}!utils.hpp@{utils.hpp}}
+\doxysubsubsection{\texorpdfstring{multiply()}{multiply()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMatriz}{Matriz}} multiply (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{matrizA,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{matrizB }\end{DoxyParamCaption})}
+
+
+
+Multiplica duas matrizes e retorna a matriz resultante. 
+
+Esta função realiza a multiplicação de duas matrizes, matrizA e matrizB, e retorna a matriz resultante. A multiplicação de matrizes é possível apenas se o número de colunas de matrizA for igual ao número de linhas de matrizB. Caso contrário, uma exceção std\+::invalid\+\_\+argument será lançada.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em matrizA} & A primeira matriz a ser multiplicada. \\
+\hline
+{\em matrizB} & A segunda matriz a ser multiplicada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+\doxylink{classMatriz}{Matriz} A matriz resultante da multiplicação de matrizA e matrizB. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Se o número de colunas de matrizA for diferente do número de linhas de matrizB.\\
+\hline
+\end{DoxyExceptions}
+A multiplicação de matrizes é realizada da seguinte forma\+:
+\begin{DoxyItemize}
+\item Para cada linha i de matrizA e cada coluna j de matrizB, calcula-\/se o produto escalar entre a linha i de matrizA e a coluna j de matrizB.
+\item O valor resultante é inserido na posição (i, j) da matriz resultante. 
+\end{DoxyItemize}
+
+Definição na linha \mbox{\hyperlink{utils_8hpp_source_l00060}{60}} do arquivo \mbox{\hyperlink{utils_8hpp_source}{utils.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00061\ \{}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{comment}{//\ Verificação\ se\ a\ multiplicação\ é\ possível}}
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}.getColunas()\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.getLinhas())}
+\DoxyCodeLine{00064\ \ \ \ \ \{}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ A\ matriz\ A\ precisa\ possui\ o\ número\ de\ colunas\ iguais\ ao\ número\ de\ linhas"{}});}
+\DoxyCodeLine{00066\ \ \ \ \ \}}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{comment}{//\ Criando\ a\ matriz\ resultante\ (C)}}
+\DoxyCodeLine{00069\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}.getLinhas(),\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.getColunas());}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{comment}{//\ Percorrendo\ as\ linhas\ de\ matrizA\ e\ as\ colunas\ de\ matrizB}}
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ =\ 1,\ linha\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}.getLinhas();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ <=\ linha;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}++)}
+\DoxyCodeLine{00073\ \ \ \ \ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ =\ 1,\ coluna\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.getColunas();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ <=\ coluna;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}++)}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ valor\ =\ 0;}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Calculando\ o\ produto\ escalar\ entre\ a\ linha\ i\ de\ A\ e\ a\ coluna\ j\ de\ B}}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{k}}\ =\ 1;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{k}}\ <=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}.getColunas();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{k}}++)}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ valor\ +=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizA}}.get(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{k}})\ *\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.get(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{k}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}});}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}.insert(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}},\ valor);}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}};\ \textcolor{comment}{//\ Retorna\ a\ matriz\ resultante}}
+\DoxyCodeLine{00089\ \}}
+
+\end{DoxyCode}
+\Hypertarget{utils_8hpp_a3cbccd713cd5551833ad82c9bcfc1df6}\label{utils_8hpp_a3cbccd713cd5551833ad82c9bcfc1df6} 
+\index{utils.hpp@{utils.hpp}!sum@{sum}}
+\index{sum@{sum}!utils.hpp@{utils.hpp}}
+\doxysubsubsection{\texorpdfstring{sum()}{sum()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMatriz}{Matriz}} sum (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{matrixA,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{matrizB }\end{DoxyParamCaption})}
+
+
+
+Soma duas matrizes de mesmo tamanho. 
+
+Esta função realiza a soma elemento a elemento das matrizes passadas por parâmetro, retornando uma nova matriz com o resultado.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em matrixA} & Primeira matriz de entrada, cujas dimensões (linhas e colunas) devem ser iguais às de {\ttfamily matrizB}. \\
+\hline
+{\em matrizB} & Segunda matriz de entrada, com dimensões compatíveis com {\ttfamily matrixA}, para que a soma seja realizada corretamente.\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Exceção lançada caso as matrizes fornecidas não possuam as mesmas dimensões, impossibilitando a operação de soma.\\
+\hline
+\end{DoxyExceptions}
+\begin{DoxyReturn}{Retorna}
+Uma nova matriz que representa o resultado da soma elemento a elemento de {\ttfamily matrixA} e {\ttfamily matrizB}, mantendo as mesmas dimensões das matrizes de entrada. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{utils_8hpp_source_l00023}{23}} do arquivo \mbox{\hyperlink{utils_8hpp_source}{utils.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00024\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getLinhas()\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.getLinhas()\ ||\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getColunas()\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.getColunas())}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ As\ matrizes\ não\ possuem\ o\ mesmo\ tamanho"{}});}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getLinhas(),\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getColunas());}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ =\ 1,\ linha\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getLinhas();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ <=\ linha;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}++)}
+\DoxyCodeLine{00031\ \ \ \ \ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ =\ 1,\ coluna\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.getColunas();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ <=\ coluna;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}++)}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ valor\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrixA}}.get(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}})\ +\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matrizB}}.get(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}});}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}.insert(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}},\ valor);}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00038\ \ \ \ \ \}}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}};}
+\DoxyCodeLine{00041\ \}}
+
+\end{DoxyCode}

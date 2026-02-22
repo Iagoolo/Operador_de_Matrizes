@@ -1,0 +1,54 @@
+\doxysection{Matriz.\+hpp}
+\hypertarget{Matriz_8hpp_source}{}\label{Matriz_8hpp_source}\index{include/matriz/Matriz.hpp@{include/matriz/Matriz.hpp}}
+\mbox{\hyperlink{Matriz_8hpp}{Ir para a documentação desse arquivo.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ MATRIZ\_HPP}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00002}00002\ \textcolor{preprocessor}{\#define\ MATRIZ\_HPP}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00005}00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Node_8hpp}{node/Node.hpp}}"{}}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00006}00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{IteratorM_8hpp}{IteratorM/IteratorM.hpp}}"{}}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00032}\mbox{\hyperlink{classMatriz}{00032}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMatriz}{Matriz}}}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00033}00033\ \{}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00034}00034\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00035}00035\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *cabecalho;\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00036}00036\ \ \ \ \ \textcolor{keywordtype}{int}\ linhas;\ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00037}00037\ \ \ \ \ \textcolor{keywordtype}{int}\ colunas;\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00039}00039\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00050}00050\ \ \ \ \ \mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00077}00077\ \ \ \ \ \mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&ln,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&cl);}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00092}00092\ \ \ \ \ \mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classMatriz}{Matriz}}\ \&outra);}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00093}00093\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00117}00117\ \ \ \ \ \mbox{\hyperlink{classMatriz_a2092b7a289ecec369e1da407d5839f5a}{\string~Matriz}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00118}00118\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00133}00133\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00134}00134\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00144}00144\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00145}00145\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00156}00156\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00157}00157\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00167}00167\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00168}00168\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00190}00190\ \ \ \ \ \mbox{\hyperlink{classMatriz}{Matriz}}\ \mbox{\hyperlink{classMatriz_ad9ae4337ffba545a2d0039ecfe8f556a}{operator=}}(\mbox{\hyperlink{classMatriz}{Matriz}}\ matriz);}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00191}00191\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00200}00200\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classMatriz_aac16f51b920e0ae269f5e2b78fa9fad5}{getLinhas}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00201}00201\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00210}00210\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classMatriz_a598a301d6e02ba9669e806116f15c396}{getColunas}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00211}00211\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00240}00240\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMatriz_a45b783c49e5a4175487b121f5615790c}{limpar}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00241}00241\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00272}00272\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMatriz_add3295e730032050b85b6e9598c005db}{insert}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posI,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posJ,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&value);}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00273}00273\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00292}00292\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6}{get}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posI,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posJ);}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00293}00293\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00313}00313\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6}{get}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posI,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \&posJ)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00314}00314\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00322}00322\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMatriz_af8987741da4cabe0aa054f2e8b077a97}{print}}();}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00323}00323\ \};}
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00324}00324\ }
+\DoxyCodeLine{\Hypertarget{Matriz_8hpp_source_l00325}00325\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

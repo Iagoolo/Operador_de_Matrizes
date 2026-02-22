@@ -1,0 +1,785 @@
+\doxysection{Referência da Classe Matriz}
+\hypertarget{classMatriz}{}\label{classMatriz}\index{Matriz@{Matriz}}
+
+
+Classe que representa uma matriz esparsa.  
+
+
+
+
+{\ttfamily \#include $<$Matriz.\+hpp$>$}
+
+\doxysubsubsection*{Membros Públicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão da classe \doxylink{classMatriz}{Matriz}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz_a721eb10993176937db61ef9449d6c585}{Matriz}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ln}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{cl}})
+\begin{DoxyCompactList}\small\item\em Construtor da classe \doxylink{classMatriz}{Matriz} que inicializa uma matriz esparsa com linhas e colunas especificadas. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz_a027f4dded26556aebb447cdf7ed6254c}{Matriz}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{outra}})
+\begin{DoxyCompactList}\small\item\em Construtor de cópia para a classe \doxylink{classMatriz}{Matriz}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz_a2092b7a289ecec369e1da407d5839f5a}{\texorpdfstring{$\sim$}{\string~}\+Matriz}} ()
+\begin{DoxyCompactList}\small\item\em Destrutor da classe \doxylink{classMatriz}{Matriz}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM}{IteratorM}} \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}} ()
+\begin{DoxyCompactList}\small\item\em Inicializa um iterador que aponta para o primeiro elemento significativo da matriz. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM}{IteratorM}} \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}} ()
+\begin{DoxyCompactList}\small\item\em Iterador que aponta para o final da matriz. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM}{IteratorM}} \mbox{\hyperlink{classMatriz_a7ddf93c221713ab6f84a09d1d860379d}{begin}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Iterador que aponta para o primeiro elemento significativo da matriz (versão const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM}{IteratorM}} \mbox{\hyperlink{classMatriz_a6782e1dd06775c6a4efccba3ffc85716}{end}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Iterador que aponta para o final da matriz (versão const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMatriz}{Matriz}} \mbox{\hyperlink{classMatriz_ad9ae4337ffba545a2d0039ecfe8f556a}{operator=}} (\mbox{\hyperlink{classMatriz}{Matriz}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}})
+\begin{DoxyCompactList}\small\item\em Sobrecarga do operador de atribuição para a classe \doxylink{classMatriz}{Matriz}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \mbox{\hyperlink{classMatriz_aac16f51b920e0ae269f5e2b78fa9fad5}{get\+Linhas}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Retorna a quantidade de linhas da matriz. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \mbox{\hyperlink{classMatriz_a598a301d6e02ba9669e806116f15c396}{get\+Colunas}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Retorna a quantidade de colunas da matriz. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} \mbox{\hyperlink{classMatriz_a45b783c49e5a4175487b121f5615790c}{limpar}} ()
+\begin{DoxyCompactList}\small\item\em Limpa os dados armazenados na matriz esparsa. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} \mbox{\hyperlink{classMatriz_add3295e730032050b85b6e9598c005db}{insert}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{value}})
+\begin{DoxyCompactList}\small\item\em Insere um valor em uma posição específica da matriz esparsa. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \mbox{\hyperlink{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6}{get}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})
+\begin{DoxyCompactList}\small\item\em Retorna o valor armazenado em uma posição específica da matriz esparsa. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \mbox{\hyperlink{classMatriz_a9a5f501398bc63f5bf99c9061eea5b12}{get}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}, \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}}) \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Retorna o valor armazenado na matriz em uma posição específica (versão const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} \mbox{\hyperlink{classMatriz_af8987741da4cabe0aa054f2e8b077a97}{print}} ()
+\begin{DoxyCompactList}\small\item\em Imprime a matriz no console. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Classe que representa uma matriz esparsa. 
+
+A classe \doxylink{classMatriz}{Matriz} implementa uma estrutura de dados para armazenar matrizes esparsas, onde a maioria dos elementos são zeros. Utiliza uma lista encadeada de nós para armazenar apenas os elementos não-\/zero, economizando memória e permitindo operações eficientes.
+
+A matriz é representada por um nó-\/cabeçalho que atua como sentinela para a estrutura interna. Este nó-\/cabeçalho aponta para si mesmo em ambas as direções (direita e abaixo) quando a matriz está vazia. A classe fornece métodos para inserir, acessar e remover elementos, além de obter o número de linhas e colunas e imprimir a matriz.
+
+\begin{DoxyNote}{Observação}
+
+\begin{DoxyItemize}
+\item A matriz é inicializada com um nó-\/cabeçalho que aponta para si mesmo.
+\item Os índices das linhas e colunas começam em 1.
+\item A inserção de elementos é feita apenas em posições válidas (dentro dos limites da matriz).
+\end{DoxyItemize}
+\end{DoxyNote}
+\begin{DoxyWarning}{Aviso}
+
+\begin{DoxyItemize}
+\item A tentativa de acessar ou inserir elementos em posições inválidas (fora dos limites da matriz) resultará em uma exceção std\+::invalid\+\_\+argument. 
+\end{DoxyItemize}
+\end{DoxyWarning}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8hpp_source_l00032}{32}} do arquivo \mbox{\hyperlink{Matriz_8hpp_source}{Matriz.\+hpp}}.
+
+
+
+\doxysubsection{Construtores e Destrutores}
+\Hypertarget{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}\label{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Construtor padrão da classe \doxylink{classMatriz}{Matriz}. 
+
+Este construtor inicializa os valores de linhas e colunas com zero e cria o nó-\/cabeçalho. Este nó-\/cabeçalho atua como sentinela para a estrutura interna da matriz, permitindo operações de inserção, remoção e acesso eficientes. Inicialmente, o nó-\/cabeçalho aponta para si mesmo em ambas as direções (direita e abaixo), indicando que a matriz ainda não possui elementos de dados. 
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00004}{4}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00004\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ cabecalho(\textcolor{keyword}{new}\ \mbox{\hyperlink{structNode}{Node}}(0,\ 0,\ 0)),\ linhas(0),\ colunas(0)}
+\DoxyCodeLine{00005\ \{}
+\DoxyCodeLine{00006\ \ \ \ \ cabecalho-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}}\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ cabecalho;}
+\DoxyCodeLine{00007\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a721eb10993176937db61ef9449d6c585}\label{classMatriz_a721eb10993176937db61ef9449d6c585} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{ln,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{cl }\end{DoxyParamCaption})}
+
+
+
+Construtor da classe \doxylink{classMatriz}{Matriz} que inicializa uma matriz esparsa com linhas e colunas especificadas. 
+
+Este construtor verifica primeiro se os valores passados para o número de linhas (lin) e colunas (col) são maiores que zero. Caso contrário, é lançada uma exceção std\+::invalid\+\_\+argument, garantindo que somente matrizes com dimensões válidas sejam criadas.
+
+Em seguida, são inicializadas\+:
+\begin{DoxyItemize}
+\item As variáveis internas para armazenar a quantidade de linhas e colunas.
+\item Um nó-\/cabeçalho que serve como referência principal da estrutura, mantendo laços para si mesmo tanto à direita quanto abaixo.
+\item Um conjunto de nós auxiliares, linkados entre si de maneira circular\+:
+\begin{DoxyItemize}
+\item Nós responsáveis pelas linhas (um nó para cada linha),
+\item Nós responsáveis pelas colunas (um nó para cada coluna).
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+Cada nó de linha aponta para si mesmo à direita, enquanto cada nó de coluna aponta para si mesmo abaixo, formando estruturas circulares independentes para linhas e colunas, todas centralizadas no nó-\/cabeçalho.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em lin} & Quantidade de linhas da matriz (deve ser um valor maior que zero). \\
+\hline
+{\em col} & Quantidade de colunas da matriz (deve ser um valor maior que zero).\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Exceção lançada quando lin ou col são menores ou iguais a zero. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00009}{9}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{lin}}\ <=\ 0\ ||\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{col}}\ <=\ 0)}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ Tamanho\ de\ matriz\ inválido,\ insira\ valores\ maiores\ que\ 0"{}});}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ linhas\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{lin}};}
+\DoxyCodeLine{00016\ \ \ \ \ colunas\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{col}};}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \ \ \ \ cabecalho\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{structNode}{Node}}(0,\ 0,\ 0);}
+\DoxyCodeLine{00019\ \ \ \ \ cabecalho-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}}\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ cabecalho;}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxLinha}}\ =\ cabecalho;}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ =\ 1;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ <=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{lin}};\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}++)}
+\DoxyCodeLine{00023\ \ \ \ \ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{structNode}{Node}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}},\ 0,\ 0);}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxLinha}}-\/>abaixo\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}-\/>direita\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxLinha}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00028\ \ \ \ \ \}}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxLinha}}-\/>abaixo\ =\ cabecalho;}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxColuna}}\ =\ cabecalho;}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ =\ 1;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ <=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{col}};\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}++)}
+\DoxyCodeLine{00033\ \ \ \ \ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{structNode}{Node}}(0,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}},\ 0);}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxColuna}}-\/>direita\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}-\/>abaixo\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxColuna}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00038\ \ \ \ \ \}}
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{auxColuna}}-\/>direita\ =\ cabecalho;}
+\DoxyCodeLine{00040\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a027f4dded26556aebb447cdf7ed6254c}\label{classMatriz_a027f4dded26556aebb447cdf7ed6254c} 
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{Matriz()}{Matriz()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily Matriz\+::\+Matriz (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classMatriz}{Matriz}} \&}]{outra }\end{DoxyParamCaption})}
+
+
+
+Construtor de cópia para a classe \doxylink{classMatriz}{Matriz}. 
+
+Este construtor cria uma nova instância de \doxylink{classMatriz}{Matriz} a partir de outra instância existente, realizando uma cópia profunda dos elementos da matriz original. Inicialmente, ele chama o construtor principal da classe, passando como argumentos o número de linhas e colunas da matriz a ser copiada, garantindo que a nova matriz possua a mesma estrutura de armazenamento.
+
+Após a alocação da estrutura adequada, o construtor itera por todos os elementos da matriz original ("{}outra"{}) usando um iterador (\doxylink{classIteratorM}{IteratorM}). Para cada elemento encontrado, o método insert é invocado para inserir o valor na nova matriz, mantendo a posição indicada pelos atributos "{}linha"{} e "{}coluna"{} presentes na estrutura apontada pelo iterador.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em outra} & Referência para a instância da matriz que será copiada. \\
+\hline
+\end{DoxyParams}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00042}{42}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classMatriz_a7de756301bddbc4b0b5d2a0f2b1fc695}{Matriz}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{outra}}.linhas,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{outra}}.colunas)}
+\DoxyCodeLine{00043\ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordflow}{for}\ (\mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{outra}}.begin();\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{outra}}.end();\ ++\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}})}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ this-\/>\mbox{\hyperlink{classMatriz_add3295e730032050b85b6e9598c005db}{insert}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna,\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}});}
+\DoxyCodeLine{00046\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a2092b7a289ecec369e1da407d5839f5a}\label{classMatriz_a2092b7a289ecec369e1da407d5839f5a} 
+\index{Matriz@{Matriz}!````~Matriz@{\texorpdfstring{$\sim$}{\string~}Matriz}}
+\index{````~Matriz@{\texorpdfstring{$\sim$}{\string~}Matriz}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Matriz()}{\string~Matriz()}}
+{\footnotesize\ttfamily Matriz\+::\texorpdfstring{$\sim$}{\string~}\+Matriz (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destrutor da classe \doxylink{classMatriz}{Matriz}. 
+
+Este destrutor é responsável por desalocar toda a memória alocada pela matriz esparsa, incluindo os nós de dados e os nós sentinela.
+
+A operação é realizada em várias etapas para evitar vazamento de memória e acessos inválidos\+:
+
+
+\begin{DoxyItemize}
+\item Verifica se o nó cabeçalho é nulo. Se for, a matriz está vazia e não há nada a ser desalocado
+\item Inicia a partir do primeiro nó sentinela abaixo do cabeçalho e, enquanto não retorna para o cabeçalho, desaloca cada nó.
+\item Inicia a partir do primeiro nó sentinela à direita do cabeçalho e, seguindo até retornar ao cabeçalho, desaloca cada nó.
+\item Após remover todos os nós sentinela nas linhas e colunas, o cabeçalho é removido.
+\item O ponteiro do cabeçalho é então definido como nullptr para evitar acessos inválidos posteriores.
+\end{DoxyItemize}
+
+\begin{DoxyNote}{Observação}
+Este método garante que todos os nós foram corretamente liberados, evitando vazamentos de memória e a tentativa de desalocar a mesma memória mais de uma vez. 
+\end{DoxyNote}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00088}{88}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00089\ \{}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordflow}{if}\ (cabecalho\ ==\ \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \ \ \ \ \mbox{\hyperlink{classMatriz_a45b783c49e5a4175487b121f5615790c}{limpar}}();}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ !=\ cabecalho)}
+\DoxyCodeLine{00097\ \ \ \ \ \{}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximoLinha}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}};}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximoLinha}};}
+\DoxyCodeLine{00101\ \ \ \ \ \}}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00104\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ !=\ cabecalho)}
+\DoxyCodeLine{00105\ \ \ \ \ \{}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximoColuna}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}};}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximoColuna}};}
+\DoxyCodeLine{00109\ \ \ \ \ \}}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keyword}{delete}\ cabecalho;}
+\DoxyCodeLine{00112\ \ \ \ \ cabecalho\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00113\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}\label{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c} 
+\index{Matriz@{Matriz}!begin@{begin}}
+\index{begin@{begin}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{begin()}{begin()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM}{IteratorM}} Matriz\+::begin (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Inicializa um iterador que aponta para o primeiro elemento significativo da matriz. 
+
+Esta função permite obter um iterador para o primeiro nó principal da matriz esparsa (localizado logo abaixo do cabeçalho), facilitando o acesso aos elementos e a manipulação da estrutura de dados. O iterador retornado aponta para o primeiro nó relevante da linha principal, permitindo assim percorrer as colunas de forma apropriada.
+
+\begin{DoxyReturn}{Retorna}
+Retorna um objeto de iterador (\doxylink{classIteratorM}{IteratorM}) posicionado no início da matriz esparsa.
+\end{DoxyReturn}
+\begin{DoxyNote}{Observação}
+Esse método presume que a matriz está devidamente inicializada e que o cabeçalho aponta para posicionamentos válidos da estrutura. 
+\end{DoxyNote}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00048}{48}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00049\ \{}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classIteratorM}{IteratorM}}(cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}},\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}});}
+\DoxyCodeLine{00051\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a7ddf93c221713ab6f84a09d1d860379d}\label{classMatriz_a7ddf93c221713ab6f84a09d1d860379d} 
+\index{Matriz@{Matriz}!begin@{begin}}
+\index{begin@{begin}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{begin()}{begin()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM}{IteratorM}} Matriz\+::begin (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Iterador que aponta para o primeiro elemento significativo da matriz (versão const). 
+
+Esta função é uma sobrecarga da função \doxylink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin()} que permite obter um iterador para o primeiro nó principal da matriz esparsa, sem permitir alterações nos valores da matriz. O iterador retornado aponta para o primeiro nó relevante
+
+\begin{DoxyReturn}{Retorna}
+\doxylink{classIteratorM}{IteratorM} Objeto iterador apontando para o início da matriz. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00058}{58}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00059\ \{}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classIteratorM}{IteratorM}}(cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}},\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}});}
+\DoxyCodeLine{00061\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a50d46c6366b07dda1da18bcfcea762df}\label{classMatriz_a50d46c6366b07dda1da18bcfcea762df} 
+\index{Matriz@{Matriz}!end@{end}}
+\index{end@{end}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{end()}{end()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM}{IteratorM}} Matriz\+::end (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Iterador que aponta para o final da matriz. 
+
+Esta função provê um objeto \doxylink{classIteratorM}{IteratorM} associado à lista principal de nós da matriz esparsa, indicando uma posição que corresponde ao final da estrutura de dados.
+
+\begin{DoxyReturn}{Retorna}
+\doxylink{classIteratorM}{IteratorM} Objeto iterador apontando para o final da matriz. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00053}{53}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00054\ \{}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classIteratorM}{IteratorM}}(cabecalho,\ cabecalho-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}});}
+\DoxyCodeLine{00056\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a6782e1dd06775c6a4efccba3ffc85716}\label{classMatriz_a6782e1dd06775c6a4efccba3ffc85716} 
+\index{Matriz@{Matriz}!end@{end}}
+\index{end@{end}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{end()}{end()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM}{IteratorM}} Matriz\+::end (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Iterador que aponta para o final da matriz (versão const). 
+
+Esta função é uma sobrecarga da função \doxylink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end()} que permite obter um iterador para o final da matriz esparsa, sem permitir alterações nos valores da matriz. O iterador retornado aponta para o final da estrutura de dados.
+
+\begin{DoxyReturn}{Retorna}
+\doxylink{classIteratorM}{IteratorM} Objeto iterador apontando para o final da matriz. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00063}{63}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00064\ \{}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classIteratorM}{IteratorM}}(cabecalho,\ cabecalho-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}});}
+\DoxyCodeLine{00066\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6}\label{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6} 
+\index{Matriz@{Matriz}!get@{get}}
+\index{get@{get}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} Matriz\+::get (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posI,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posJ }\end{DoxyParamCaption})}
+
+
+
+Retorna o valor armazenado em uma posição específica da matriz esparsa. 
+
+Esta função acessa o elemento na posição ( {\ttfamily posI}, {\ttfamily posJ}) da matriz esparsa. Ela espera que os índices informados sigam a convenção onde o primeiro índice é 1 e o último corresponde ao número total de linhas ou colunas da matriz.
+
+A função utiliza um iterador para percorrer a matriz, comparando as posições dos nós com os índices informados. Se o nó correspondente à posição ( {\ttfamily posI}, {\ttfamily posJ}) for encontrado, a função retorna o valor armazenado nele. Caso contrário, a função retornará 0, indicando que não há valor armazenado na posição informada.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em posI} & Constante que referencia o índice da linha desejada (deve estar no intervalo \mbox{[}1, linhas\mbox{]}). \\
+\hline
+{\em posJ} & Constante que referencia o índice da coluna desejada (deve estar no intervalo \mbox{[}1, colunas\mbox{]}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+double O elemento contido na posição especificada, ou 0 caso não exista um nó correspondente.
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Se {\ttfamily posI} ou {\ttfamily posJ} forem menores ou iguais a 0 ou excederem as dimensões da matriz. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00200}{200}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00201\ \{}
+\DoxyCodeLine{00202\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI\ <=\ 0\ ||\ posI\ >}}\ linhas\ ||\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ\ <=\ 0\ ||\ posJ\ >}}\ colunas)}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ Local\ de\ acesso\ inválido"{}});}
+\DoxyCodeLine{00204\ }
+\DoxyCodeLine{00205\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ =\ \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}}();}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \ \ \ \ \textcolor{comment}{//\ Avança\ enquanto\ o\ nó\ atual\ estiver\ "{}antes"{}\ da\ posição\ desejada.}}
+\DoxyCodeLine{00208\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ !=\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}()\ \&\&}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \ \ \ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ ||}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ \ \ \ \ \ \ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})))}
+\DoxyCodeLine{00211\ \ \ \ \ \{}
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ ++\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00213\ \ \ \ \ \}}
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00215\ \ \ \ \ \textcolor{comment}{//\ Se\ o\ nó\ atual\ corresponde\ exatamente\ à\ posição,\ retorna\ o\ valor.}}
+\DoxyCodeLine{00216\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ !=\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}()\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>\mbox{\hyperlink{structNode_aed29de4c5d116b3f4a9880896d0023d3}{linha}}\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})}
+\DoxyCodeLine{00217\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00218\ }
+\DoxyCodeLine{00219\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{00220\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a9a5f501398bc63f5bf99c9061eea5b12}\label{classMatriz_a9a5f501398bc63f5bf99c9061eea5b12} 
+\index{Matriz@{Matriz}!get@{get}}
+\index{get@{get}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} Matriz\+::get (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posI,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posJ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna o valor armazenado na matriz em uma posição específica (versão const). 
+
+Mesma funcionalidade da versão não-\/const, mas permite consultar valores em matrizes constantes, sem modificá-\/las.
+
+Esta função é uma sobrecarga da função \doxylink{classMatriz_a9062dbfd6809c9d0a4f177f6df0269d6}{get()} que permite consultar valores em matrizes constantes, sem alterar seu conteúdo. A diferença é que esta versão não permite alterar o conteúdo da matriz, garantindo a integridade dos dados.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em posI} & Índice da linha solicitada. \\
+\hline
+{\em posJ} & Índice da coluna solicitada. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+O valor do tipo double encontrado na posição indicada, ou 0
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Se {\ttfamily posI} ou {\ttfamily posJ} forem menores ou iguais a 0 ou excederem as dimensões da matriz. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00222}{222}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00223\ \{}
+\DoxyCodeLine{00224\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI\ <=\ 0\ ||\ posI\ >}}\ linhas\ ||\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ\ <=\ 0\ ||\ posJ\ >}}\ colunas)}
+\DoxyCodeLine{00225\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ Local\ de\ acesso\ inválido"{}});}
+\DoxyCodeLine{00226\ }
+\DoxyCodeLine{00227\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ =\ \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}}();}
+\DoxyCodeLine{00228\ }
+\DoxyCodeLine{00229\ \ \ \ \ \textcolor{comment}{//\ Avança\ enquanto\ o\ nó\ atual\ estiver\ "{}antes"{}\ da\ posição\ desejada.}}
+\DoxyCodeLine{00230\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ !=\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}()\ \&\&}
+\DoxyCodeLine{00231\ \ \ \ \ \ \ \ \ \ \ \ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ ||}
+\DoxyCodeLine{00232\ \ \ \ \ \ \ \ \ \ \ \ \ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})))}
+\DoxyCodeLine{00233\ \ \ \ \ \{}
+\DoxyCodeLine{00234\ \ \ \ \ \ \ \ \ ++\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00235\ \ \ \ \ \}}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00237\ \ \ \ \ \textcolor{comment}{//\ Se\ o\ nó\ atual\ corresponde\ exatamente\ à\ posição,\ retorna\ o\ valor.}}
+\DoxyCodeLine{00238\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ !=\ \mbox{\hyperlink{classMatriz_a50d46c6366b07dda1da18bcfcea762df}{end}}()\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>\mbox{\hyperlink{structNode_aed29de4c5d116b3f4a9880896d0023d3}{linha}}\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})}
+\DoxyCodeLine{00239\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00240\ }
+\DoxyCodeLine{00241\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{00242\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a598a301d6e02ba9669e806116f15c396}\label{classMatriz_a598a301d6e02ba9669e806116f15c396} 
+\index{Matriz@{Matriz}!getColunas@{getColunas}}
+\index{getColunas@{getColunas}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{getColunas()}{getColunas()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} Matriz\+::get\+Colunas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna a quantidade de colunas da matriz. 
+
+\begin{DoxyReturn}{Retorna}
+Número de colunas da matriz.
+\end{DoxyReturn}
+Semelhante a \doxylink{classMatriz_aac16f51b920e0ae269f5e2b78fa9fad5}{get\+Linhas()}, utilizada para consultar o total de colunas da estrutura. 
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00083}{83}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00084\ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keywordflow}{return}\ colunas;}
+\DoxyCodeLine{00086\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_aac16f51b920e0ae269f5e2b78fa9fad5}\label{classMatriz_aac16f51b920e0ae269f5e2b78fa9fad5} 
+\index{Matriz@{Matriz}!getLinhas@{getLinhas}}
+\index{getLinhas@{getLinhas}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{getLinhas()}{getLinhas()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} Matriz\+::get\+Linhas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna a quantidade de linhas da matriz. 
+
+\begin{DoxyReturn}{Retorna}
+Número de linhas da matriz.
+\end{DoxyReturn}
+Esta função permite consultar o total de linhas para verificação de limites ou para iterações relacionadas ao tamanho da matriz. 
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00078}{78}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{return}\ linhas;}
+\DoxyCodeLine{00081\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_add3295e730032050b85b6e9598c005db}\label{classMatriz_add3295e730032050b85b6e9598c005db} 
+\index{Matriz@{Matriz}!insert@{insert}}
+\index{insert@{insert}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} Matriz\+::insert (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posI,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{int}} \&}]{posJ,  }\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \&}]{value }\end{DoxyParamCaption})}
+
+
+
+Insere um valor em uma posição específica da matriz esparsa. 
+
+Esta função permite inserir uma nova célula com valor diferente de zero em uma matriz esparsa, levando em conta sua organização em listas duplamente encadeadas na horizontal e vertical. Qualquer valor igual a zero é ignorado, pois não se armazena valores nulos na estrutura. Caso a posição informada não seja válida, uma exceção de argumento inválido é lançada.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em posI} & Índice da linha na qual a célula será inserida. Deve ser um valor positivo e menor ou igual ao número total de linhas da matriz. \\
+\hline
+{\em posJ} & Índice da coluna na qual a célula será inserida. Deve ser um valor positivo e menor ou igual ao número total de colunas da matriz. \\
+\hline
+{\em value} & Valor a ser armazenado na nova célula. Valores iguais a zero não são inseridos na matriz.\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceções}
+{\em std\+::invalid\+\_\+argument} & Lançada quando (posI, posJ) excede os limites de linhas ou colunas definidos para a matriz.\\
+\hline
+\end{DoxyExceptions}
+A função percorre primeiro a lista horizontal (linha) correspondente para localizar a posição adequada. Caso já exista um nó na mesma coluna, o valor é atualizado. Se não existir, cria-\/se um novo nó para armazenar o valor na posição indicada. Após isso, a função também atualiza a referência vertical (coluna), posicionando o novo nó de forma adequada na estrutura de dados. 
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00153}{153}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00154\ \{}
+\DoxyCodeLine{00155\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{value}}\ ==\ 0)}
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00158\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI\ <=\ 0\ ||\ posI\ >}}\ linhas\ ||\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ\ <=\ 0\ ||\ posJ\ >}}\ colunas)}
+\DoxyCodeLine{00159\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Erro:\ Local\ de\ inserção\ inválido"{}});}
+\DoxyCodeLine{00160\ }
+\DoxyCodeLine{00161\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ =\ cabecalho;}
+\DoxyCodeLine{00162\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}-\/>linha\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}})}
+\DoxyCodeLine{00163\ \ \ \ \ \{}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00165\ \ \ \ \ \}}
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00167\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}};}
+\DoxyCodeLine{00168\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>direita\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{linhaAtual}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>direita-\/>coluna\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})}
+\DoxyCodeLine{00169\ \ \ \ \ \{}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00171\ \ \ \ \ \}}
+\DoxyCodeLine{00172\ }
+\DoxyCodeLine{00173\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>direita-\/>coluna\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})}
+\DoxyCodeLine{00174\ \ \ \ \ \{}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}}-\/>\mbox{\hyperlink{structNode_a4336ead86378a5871a13ec073415c8f5}{atualizaValor}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{value}});}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00177\ \ \ \ \ \}}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{structNode}{Node}}(\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}},\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{value}});}
+\DoxyCodeLine{00180\ }
+\DoxyCodeLine{00181\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}-\/>direita\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>direita;}
+\DoxyCodeLine{00182\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>direita\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00183\ }
+\DoxyCodeLine{00184\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ =\ cabecalho;}
+\DoxyCodeLine{00185\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}-\/>coluna\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posJ}})}
+\DoxyCodeLine{00186\ \ \ \ \ \{}
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00188\ \ \ \ \ \}}
+\DoxyCodeLine{00189\ }
+\DoxyCodeLine{00190\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}};}
+\DoxyCodeLine{00191\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>abaixo\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{colunaAtual}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>abaixo-\/>linha\ <\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{posI}})}
+\DoxyCodeLine{00192\ \ \ \ \ \{}
+\DoxyCodeLine{00193\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00194\ \ \ \ \ \}}
+\DoxyCodeLine{00195\ }
+\DoxyCodeLine{00196\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00197\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{aux}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{novo}};}
+\DoxyCodeLine{00198\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_a45b783c49e5a4175487b121f5615790c}\label{classMatriz_a45b783c49e5a4175487b121f5615790c} 
+\index{Matriz@{Matriz}!limpar@{limpar}}
+\index{limpar@{limpar}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{limpar()}{limpar()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} Matriz\+::limpar (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Limpa os dados armazenados na matriz esparsa. 
+
+Esta função remove todos os nós de dados presentes na matriz esparsa, liberando a memória alocada para estes nós.
+
+Procedimento\+:
+\begin{DoxyEnumerate}
+\item Verifica se o nó cabeçalho da matriz é nulo. Se for, a função retorna imediatamente, pois não há estrutura alocada para ser limpa.
+\item Obtém o primeiro sentinela de linha a partir do cabeçalho (cabecalho-\/\texorpdfstring{$>$}{>}abaixo). Caso esse sentinela seja o próprio cabeçalho, a matriz está vazia, e a função retorna sem realizar nenhuma ação.
+\item Quebra a circularidade vertical\+:
+\begin{DoxyItemize}
+\item Percorre a lista de sentinelas de linha até encontrar a última linha (um nó cujo ponteiro "{}abaixo"{} aponta para o cabeçalho).
+\item Ajusta o ponteiro "{}abaixo"{} do último nó para nullptr, transformando a lista circular em uma lista linear, o que facilita a iteração e remoção dos nós.
+\end{DoxyItemize}
+\item Para cada linha (sentinela) na lista linear\+:
+\begin{DoxyItemize}
+\item Percorre a lista horizontal de nós de dados. Essa lista é circular, com os dados localizados entre o ponteiro "{}direita"{} do sentinela e o próprio sentinela.
+\item Exclui cada nó de dado da linha, armazenando o nó seguinte antes de chamar delete, de forma a não perder a referência.
+\item Após excluir os nós de dados, restaura o ponteiro "{}direita"{} do sentinela para que ele aponte para ele mesmo.
+\end{DoxyItemize}
+\item Restaura a circularidade vertical\+:
+\begin{DoxyItemize}
+\item Após a limpeza, percorre novamente a lista linear de linhas até o último nó.
+\item Reconfigura o ponteiro "{}abaixo"{} do último nó para apontar novamente ao cabeçalho da matriz.
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\begin{DoxyNote}{Observação}
+
+\begin{DoxyItemize}
+\item A função somente remove os nós de dados e restaura os ponteiros dos sentinelas, mantendo o nó cabeçalho intacto.
+\item A estrutura original da matriz esparsa é preservada, permitindo que a mesma seja reutilizada posteriormente. 
+\end{DoxyItemize}
+\end{DoxyNote}
+
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00115}{115}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00116\ \{}
+\DoxyCodeLine{00117\ \ \ \ \ \textcolor{keywordflow}{if}\ (cabecalho\ ==\ \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00120\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{LinhaAtual}}\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00121\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{LinhaAtual}}\ ==\ cabecalho)}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00124\ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{LinhaAtual}};}
+\DoxyCodeLine{00125\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>abaixo\ !=\ cabecalho)}
+\DoxyCodeLine{00126\ \ \ \ \ \{}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00128\ \ \ \ \ \}}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{keywordflow}{for}\ (\mbox{\hyperlink{structNode}{Node}}\ *linha\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{LinhaAtual}};\ linha\ !=\ \textcolor{keyword}{nullptr};\ linha\ =\ linha-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}})}
+\DoxyCodeLine{00133\ \ \ \ \ \{}
+\DoxyCodeLine{00134\ }
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{atual}}\ =\ linha-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{atual}}\ !=\ linha)}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structNode}{Node}}\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximo}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{atual}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{atual}};}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{atual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{proximo}};}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ linha-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}}\ =\ linha;}
+\DoxyCodeLine{00143\ \ \ \ \ \}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{LinhaAtual}};}
+\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>abaixo\ !=\ \textcolor{keyword}{nullptr})}
+\DoxyCodeLine{00147\ \ \ \ \ \{}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}\ =\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00149\ \ \ \ \ \}}
+\DoxyCodeLine{00150\ \ \ \ \ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{ColunaAtual}}-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}\ =\ cabecalho;}
+\DoxyCodeLine{00151\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_ad9ae4337ffba545a2d0039ecfe8f556a}\label{classMatriz_ad9ae4337ffba545a2d0039ecfe8f556a} 
+\index{Matriz@{Matriz}!operator=@{operator=}}
+\index{operator=@{operator=}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMatriz}{Matriz}} Matriz\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classMatriz}{Matriz}}}]{matriz }\end{DoxyParamCaption})}
+
+
+
+Sobrecarga do operador de atribuição para a classe \doxylink{classMatriz}{Matriz}. 
+
+Esta função utiliza a técnica de cópia e troca (copy-\/and-\/swap) para implementar o operador de atribuição de forma segura e eficiente. Ao receber o objeto \textquotesingle{}matriz\textquotesingle{} por valor, ele garante que todos os recursos sejam copiados e que, em seguida, uma troca (std\+::swap) seja realizada entre os atributos do objeto atual e os do objeto recebido. Assim, os dados antigos do objeto atual serão automaticamente liberados quando o objeto \textquotesingle{}matriz\textquotesingle{} passado por valor for destruído, proporcionando uma forte garantia de exceção.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em matriz} & Objeto do tipo \doxylink{classMatriz}{Matriz} que contém os novos dados a serem atribuídos. Por ser passado por valor, uma cópia dos dados é criada, permitindo que a operação de troca seja efetuada sem riscos de perda de recursos em caso de erros.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Retorna o próprio objeto (\texorpdfstring{$\ast$}{*}this) já contendo os dados do objeto \textquotesingle{}matriz\textquotesingle{}. O retorno por valor, nesse contexto, assegura que o objeto resultante possui os recursos de forma consistente.
+\end{DoxyReturn}
+
+\begin{DoxyItemize}
+\item std\+::swap\+: São trocados os atributos \textquotesingle{}cabecalho\textquotesingle{}, \textquotesingle{}linhas\textquotesingle{} e \textquotesingle{}colunas\textquotesingle{} entre o objeto atual e o objeto recebido, o que permite que o estado do objeto atual seja atualizado com o novo conteúdo.
+\item Ao final da função, o objeto local \textquotesingle{}matriz\textquotesingle{} é destruído, liberando os recursos que anteriormente pertenciam ao objeto atual, evitando assim possíveis vazamentos de memória. 
+\end{DoxyItemize}
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00068}{68}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00069\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{comment}{//\ Troca\ os\ dados\ do\ objeto\ atual\ com\ os\ dados\ de\ 'matriz'}}
+\DoxyCodeLine{00071\ \ \ \ \ std::swap(cabecalho,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}.cabecalho);}
+\DoxyCodeLine{00072\ \ \ \ \ std::swap(linhas,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}.linhas);}
+\DoxyCodeLine{00073\ \ \ \ \ std::swap(colunas,\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{matriz}}.colunas);}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{comment}{//\ 'matriz'\ é\ destruída,\ liberando\ os\ recursos\ antigos}}
+\DoxyCodeLine{00075\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00076\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classMatriz_af8987741da4cabe0aa054f2e8b077a97}\label{classMatriz_af8987741da4cabe0aa054f2e8b077a97} 
+\index{Matriz@{Matriz}!print@{print}}
+\index{print@{print}!Matriz@{Matriz}}
+\doxysubsubsection{\texorpdfstring{print()}{print()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{void}} Matriz\+::print (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Imprime a matriz no console. 
+
+Exibe todas as linhas e colunas da matriz, mostrando os valores armazenados. Para posições onde não há valor armazenado (na forma esparsa), é imprimido o número 0. 
+
+Definição na linha \mbox{\hyperlink{Matriz_8cpp_source_l00244}{244}} do arquivo \mbox{\hyperlink{Matriz_8cpp_source}{Matriz.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00245\ \{}
+\DoxyCodeLine{00246\ \ \ \ \ \mbox{\hyperlink{classIteratorM}{IteratorM}}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}\ =\ \mbox{\hyperlink{classMatriz_a3a06127086fe26ecb1a8b2964d4dd54c}{begin}}();}
+\DoxyCodeLine{00247\ }
+\DoxyCodeLine{00248\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ =\ 1;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ <=\ linhas;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}++)}
+\DoxyCodeLine{00249\ \ \ \ \ \{}
+\DoxyCodeLine{00250\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ =\ 1;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}\ <=\ colunas;\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}}++)}
+\DoxyCodeLine{00251\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00252\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>linha\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{i}}\ \&\&\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current-\/>coluna\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{j}})}
+\DoxyCodeLine{00253\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00254\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ std::fixed\ <<\ std::setprecision(1)\ <<\ *\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00255\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ ++\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}};}
+\DoxyCodeLine{00256\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00257\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{00258\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00259\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}0.0"{}};}
+\DoxyCodeLine{00260\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00261\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\ "{}};}
+\DoxyCodeLine{00262\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00263\ \ \ \ \ \ \ \ \ std::cout\ <<\ std::endl;}
+\DoxyCodeLine{00264\ \ \ \ \ \}}
+\DoxyCodeLine{00265\ \}}
+
+\end{DoxyCode}
+
+
+A documentação para essa classe foi gerada a partir dos seguintes arquivos\+:\begin{DoxyCompactItemize}
+\item 
+include/matriz/\mbox{\hyperlink{Matriz_8hpp}{Matriz.\+hpp}}\item 
+src/matriz/\mbox{\hyperlink{Matriz_8cpp}{Matriz.\+cpp}}\end{DoxyCompactItemize}

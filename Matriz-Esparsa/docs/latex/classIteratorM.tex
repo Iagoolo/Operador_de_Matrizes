@@ -1,0 +1,392 @@
+\doxysection{Referência da Classe IteratorM}
+\hypertarget{classIteratorM}{}\label{classIteratorM}\index{IteratorM@{IteratorM}}
+
+
+Iterador para percorrer uma matriz esparsa.  
+
+
+
+
+{\ttfamily \#include $<$Iterator\+M.\+hpp$>$}
+
+\doxysubsubsection*{Tipos Públicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a3003ca727c300406f186135bcc696788}{iterator\+\_\+category}} = std\+::forward\+\_\+iterator\+\_\+tag
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_aad0bf401a7e3da68296e841b32824467}{difference\+\_\+type}} = std\+::ptrdiff\+\_\+t
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a2ae64e0cae0d56a70417e4899b740f3b}{value\+\_\+type}} = \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}}
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{pointer}} = \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \texorpdfstring{$\ast$}{*}
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{reference}} = \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \&
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros Públicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classIteratorM_aa9aad03200da4dedde254b87f8b9f913}{IteratorM}} ()
+\begin{DoxyCompactList}\small\item\em Construtor padrão. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM_add04cb6264feaa7a09d922e2498360db}{IteratorM}} (\mbox{\hyperlink{structNode}{Node}} \texorpdfstring{$\ast$}{*}cabecalho, \mbox{\hyperlink{structNode}{Node}} \texorpdfstring{$\ast$}{*}current)
+\begin{DoxyCompactList}\small\item\em Construtor com parâmetros. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{reference}} \mbox{\hyperlink{classIteratorM_a92e5464078dbc7979472ebe70791d83b}{operator\texorpdfstring{$\ast$}{*}}} ()
+\begin{DoxyCompactList}\small\item\em Operador de desreferenciação. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{reference}} \mbox{\hyperlink{classIteratorM_abd743e71d325e39db7623779d4aa1b46}{operator\texorpdfstring{$\ast$}{*}}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Operador de desreferenciação (const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{pointer}} \mbox{\hyperlink{classIteratorM_a1be39ae06bd0b099ad0f728689de94c9}{operator-\/$>$}} ()
+\begin{DoxyCompactList}\small\item\em Operador de acesso a membro (const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{pointer}} \mbox{\hyperlink{classIteratorM_a6366134c5544bb8e93a974e9f7d0ec84}{operator-\/$>$}} () \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Operador de acesso a membro (const). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIteratorM}{IteratorM}} \& \mbox{\hyperlink{classIteratorM_a5d799e6c31323e9f9afc4e80438e3da0}{operator++}} ()
+\begin{DoxyCompactList}\small\item\em Operador de incremento prefixado. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{bool}} \mbox{\hyperlink{classIteratorM_a6f921a41f3d1e58896872a2740d29833}{operator==}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classIteratorM}{IteratorM}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}) \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Operador de igualdade. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{bool}} \mbox{\hyperlink{classIteratorM_aafd0df0464eb6bffa1e74479cb485c99}{operator!=}} (\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classIteratorM}{IteratorM}} \&\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}) \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}}
+\begin{DoxyCompactList}\small\item\em Operador de desigualdade. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Amigos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{class}} \mbox{\hyperlink{classIteratorM_a24a0f67956fdfafc3154410dda29bf05}{Matriz}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Iterador para percorrer uma matriz esparsa. 
+
+A classe \doxylink{classIteratorM}{IteratorM} fornece um iterador para percorrer os elementos de uma matriz esparsa.
+
+@friend class \doxylink{classMatriz}{Matriz} 
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00016}{16}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+
+\doxysubsection{Documentação das definições de tipos}
+\Hypertarget{classIteratorM_aad0bf401a7e3da68296e841b32824467}\label{classIteratorM_aad0bf401a7e3da68296e841b32824467} 
+\index{IteratorM@{IteratorM}!difference\_type@{difference\_type}}
+\index{difference\_type@{difference\_type}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{difference\_type}{difference\_type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_aad0bf401a7e3da68296e841b32824467}{Iterator\+M\+::difference\+\_\+type}} =  std\+::ptrdiff\+\_\+t}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00026}{26}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+\Hypertarget{classIteratorM_a3003ca727c300406f186135bcc696788}\label{classIteratorM_a3003ca727c300406f186135bcc696788} 
+\index{IteratorM@{IteratorM}!iterator\_category@{iterator\_category}}
+\index{iterator\_category@{iterator\_category}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{iterator\_category}{iterator\_category}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a3003ca727c300406f186135bcc696788}{Iterator\+M\+::iterator\+\_\+category}} =  std\+::forward\+\_\+iterator\+\_\+tag}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00025}{25}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+\Hypertarget{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}\label{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef} 
+\index{IteratorM@{IteratorM}!pointer@{pointer}}
+\index{pointer@{pointer}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{pointer}{pointer}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{Iterator\+M\+::pointer}} =  \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \texorpdfstring{$\ast$}{*}}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00028}{28}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+\Hypertarget{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}\label{classIteratorM_abaea49efe6d3b3e086c1da26c697526c} 
+\index{IteratorM@{IteratorM}!reference@{reference}}
+\index{reference@{reference}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{reference}{reference}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{Iterator\+M\+::reference}} =  \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}} \&}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00029}{29}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+\Hypertarget{classIteratorM_a2ae64e0cae0d56a70417e4899b740f3b}\label{classIteratorM_a2ae64e0cae0d56a70417e4899b740f3b} 
+\index{IteratorM@{IteratorM}!value\_type@{value\_type}}
+\index{value\_type@{value\_type}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{value\_type}{value\_type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{using}} \mbox{\hyperlink{classIteratorM_a2ae64e0cae0d56a70417e4899b740f3b}{Iterator\+M\+::value\+\_\+type}} =  \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{double}}}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00027}{27}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+
+\doxysubsection{Construtores e Destrutores}
+\Hypertarget{classIteratorM_aa9aad03200da4dedde254b87f8b9f913}\label{classIteratorM_aa9aad03200da4dedde254b87f8b9f913} 
+\index{IteratorM@{IteratorM}!IteratorM@{IteratorM}}
+\index{IteratorM@{IteratorM}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{IteratorM()}{IteratorM()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Iterator\+M\+::\+IteratorM (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor padrão. 
+
+Inicializa o iterador com ponteiros nulos. 
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00036}{36}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00036\ :\ cabecalho(\textcolor{keyword}{nullptr}),\ current(\textcolor{keyword}{nullptr})\ \{\}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_add04cb6264feaa7a09d922e2498360db}\label{classIteratorM_add04cb6264feaa7a09d922e2498360db} 
+\index{IteratorM@{IteratorM}!IteratorM@{IteratorM}}
+\index{IteratorM@{IteratorM}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{IteratorM()}{IteratorM()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Iterator\+M\+::\+IteratorM (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structNode}{Node}} \texorpdfstring{$\ast$}{*}}]{cabecalho,  }\item[{\mbox{\hyperlink{structNode}{Node}} \texorpdfstring{$\ast$}{*}}]{current }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor com parâmetros. 
+
+Inicializa o iterador com o nó de cabeçalho e o nó atual.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em cabecalho} & Ponteiro para o nó de cabeçalho. \\
+\hline
+{\em current} & Ponteiro para o nó atual (padrão é nullptr). \\
+\hline
+\end{DoxyParams}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00046}{46}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ cabecalho(cabecalho),\ current(current)}
+\DoxyCodeLine{00047\ \ \ \ \ \{}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (current\ ==\ cabecalho)}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ cabecalho\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ current\ =\ current-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00053\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Documentação das funções}
+\Hypertarget{classIteratorM_aafd0df0464eb6bffa1e74479cb485c99}\label{classIteratorM_aafd0df0464eb6bffa1e74479cb485c99} 
+\index{IteratorM@{IteratorM}!operator"!=@{operator"!=}}
+\index{operator"!=@{operator"!=}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator"!=()}{operator!=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{bool}} Iterator\+M\+::operator!= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classIteratorM}{IteratorM}} \&}]{it }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de desigualdade. 
+
+Compara se dois iteradores são diferentes.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em it} & Iterador a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true se os iteradores são diferentes, false caso contrário. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00144}{144}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00145\ \ \ \ \ \{}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ cabecalho\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.cabecalho\ ||\ current\ !=\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current;}
+\DoxyCodeLine{00147\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_a92e5464078dbc7979472ebe70791d83b}\label{classIteratorM_a92e5464078dbc7979472ebe70791d83b} 
+\index{IteratorM@{IteratorM}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{reference}} Iterator\+M\+::operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de desreferenciação. 
+
+Retorna uma referência ao valor do nó atual.
+
+\begin{DoxyReturn}{Retorna}
+Referência ao valor do nó atual. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00062}{62}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00063\ \ \ \ \ \{}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ current-\/>\mbox{\hyperlink{structNode_a393dcc9a0fe69032baa0efba9146dbed}{valor}};}
+\DoxyCodeLine{00065\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_abd743e71d325e39db7623779d4aa1b46}\label{classIteratorM_abd743e71d325e39db7623779d4aa1b46} 
+\index{IteratorM@{IteratorM}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM_abaea49efe6d3b3e086c1da26c697526c}{reference}} Iterator\+M\+::operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de desreferenciação (const). 
+
+Retorna uma referência constante ao valor do nó atual.
+
+\begin{DoxyReturn}{Retorna}
+Referência constante ao valor do nó atual. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00074}{74}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00075\ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ current-\/>\mbox{\hyperlink{structNode_a393dcc9a0fe69032baa0efba9146dbed}{valor}};}
+\DoxyCodeLine{00077\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_a5d799e6c31323e9f9afc4e80438e3da0}\label{classIteratorM_a5d799e6c31323e9f9afc4e80438e3da0} 
+\index{IteratorM@{IteratorM}!operator++@{operator++}}
+\index{operator++@{operator++}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator++()}{operator++()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM}{IteratorM}} \& Iterator\+M\+::operator++ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de incremento prefixado. 
+
+Avança o iterador para o próximo elemento na matriz esparsa.
+
+\begin{DoxyReturn}{Retorna}
+Referência ao próprio iterador após o incremento. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00110}{110}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00111\ \ \ \ \ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ current\ =\ current-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (current\ ==\ cabecalho)}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \ \ \ \ cabecalho\ =\ cabecalho-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}};}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \ \ \ \ current\ =\ current-\/>\mbox{\hyperlink{structNode_aad364c157638e1ab1667553325470723}{abaixo}}-\/>\mbox{\hyperlink{structNode_a30f66714469c4152b77e3832ab278b2d}{direita}};}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00121\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_a1be39ae06bd0b099ad0f728689de94c9}\label{classIteratorM_a1be39ae06bd0b099ad0f728689de94c9} 
+\index{IteratorM@{IteratorM}!operator-\/$>$@{operator-\/$>$}}
+\index{operator-\/$>$@{operator-\/$>$}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator-\/$>$()}{operator->()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{pointer}} Iterator\+M\+::operator-\/$>$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de acesso a membro (const). 
+
+Retorna um ponteiro constante para o valor do nó atual.
+
+\begin{DoxyReturn}{Retorna}
+Ponteiro constante para o valor do nó atual. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00086}{86}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00087\ \ \ \ \ \{}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \&current-\/>\mbox{\hyperlink{structNode_a393dcc9a0fe69032baa0efba9146dbed}{valor}};}
+\DoxyCodeLine{00089\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_a6366134c5544bb8e93a974e9f7d0ec84}\label{classIteratorM_a6366134c5544bb8e93a974e9f7d0ec84} 
+\index{IteratorM@{IteratorM}!operator-\/$>$@{operator-\/$>$}}
+\index{operator-\/$>$@{operator-\/$>$}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator-\/$>$()}{operator->()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIteratorM_a67adb08fe732eedfa5172953d01ac2ef}{pointer}} Iterator\+M\+::operator-\/$>$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de acesso a membro (const). 
+
+Retorna um ponteiro constante para o valor do nó atual.
+
+\begin{DoxyReturn}{Retorna}
+Ponteiro constante para o valor do nó atual. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00098}{98}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00099\ \ \ \ \ \{}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \&current-\/>\mbox{\hyperlink{structNode_a393dcc9a0fe69032baa0efba9146dbed}{valor}};}
+\DoxyCodeLine{00101\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classIteratorM_a6f921a41f3d1e58896872a2740d29833}\label{classIteratorM_a6f921a41f3d1e58896872a2740d29833} 
+\index{IteratorM@{IteratorM}!operator==@{operator==}}
+\index{operator==@{operator==}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{bool}} Iterator\+M\+::operator== (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{const}} \mbox{\hyperlink{classIteratorM}{IteratorM}} \&}]{it }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Operador de igualdade. 
+
+Compara se dois iteradores são iguais.
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em it} & Iterador a ser comparado. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+true se os iteradores são iguais, false caso contrário. 
+\end{DoxyReturn}
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00131}{131}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00132\ \ \ \ \ \{}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ cabecalho\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.cabecalho\ \&\&\ current\ ==\ \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{it}}.current;}
+\DoxyCodeLine{00134\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Documentação dos símbolos amigos e relacionados}
+\Hypertarget{classIteratorM_a24a0f67956fdfafc3154410dda29bf05}\label{classIteratorM_a24a0f67956fdfafc3154410dda29bf05} 
+\index{IteratorM@{IteratorM}!Matriz@{Matriz}}
+\index{Matriz@{Matriz}!IteratorM@{IteratorM}}
+\doxysubsubsection{\texorpdfstring{Matriz}{Matriz}}
+{\footnotesize\ttfamily \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{friend}} \mbox{\hyperlink{main_8cpp_a6df00753af83f180a3a7c7b440bf17d6}{class}} \mbox{\hyperlink{classMatriz}{Matriz}}\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Definição na linha \mbox{\hyperlink{IteratorM_8hpp_source_l00018}{18}} do arquivo \mbox{\hyperlink{IteratorM_8hpp_source}{Iterator\+M.\+hpp}}.
+
+
+
+A documentação para essa classe foi gerada a partir do seguinte arquivo\+:\begin{DoxyCompactItemize}
+\item 
+include/\+Iterator\+M/\mbox{\hyperlink{IteratorM_8hpp}{Iterator\+M.\+hpp}}\end{DoxyCompactItemize}
