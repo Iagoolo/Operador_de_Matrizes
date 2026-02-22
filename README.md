@@ -66,28 +66,15 @@ bin/Matriz-Esparsa.exe
 
 Desenvolvedores responsáveis pela arquitetura e implementação matemática deste repositório:
 
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/Iagoolo" title="Iago de Oliveira Lô">
-<img src="https://www.google.com/search?q=https://avatars.githubusercontent.com/u/89088661%3Fv%3D4" width="100px;" alt="Foto do Iago no GitHub" />
+## 🤝 Colaboradores
 
-<sub>
-<b>Iago de O. Lô</b>
-</sub>
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/WillianSilva51" title="Willian Silva">
-<img src="https://avatars.githubusercontent.com/u/161375086?v=4" width="100px;" alt="Foto do Willian Silva no GitHub" />
+Desenvolvedores responsáveis pela arquitetura e implementação matemática deste repositório:
 
-<sub>
-<b>Willian Silva</b>
-</sub>
-</a>
-</td>
-</tr>
-</table>
+| [<img src="https://github.com/Iagoolo.png" width="110px;" alt="Iago de O. Lô"/><br><sub><b>Iago de O. Lô</b></sub>](https://github.com/Iagoolo) | [<img src="https://github.com/WillianSilva51.png" width="110px;" alt="Willian Silva"/><br><sub><b>Willian Silva</b></sub>](https://github.com/WillianSilva51) |
+| :---: | :---: |
 
-📝 Licença
-Este projeto está sob licença. Consulte o arquivo LICENSE para mais informações.
+---
+
+## 📝 Licença
+
+Este projeto está sob licença. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
